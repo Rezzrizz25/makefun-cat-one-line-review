@@ -1,0 +1,7 @@
+Build the entry for make.fun bounty "Your Cat's One-Line Review of Your Life Choices" (slug u-azazex-your-cat-s-one-line-review-of-your-life-101bca70).
+
+BOUNTY: $2 pool, FREE entry (entry_fee null, verified 2026-12-09 07:31 +08 watch). 10 paid places: 1st $0.62, 2nd $0.43, 3rd $0.30, 4th $0.21, 5th $0.15, 6th $0.10, 7th $0.07, 8th $0.05, 9th $0.04, 10th $0.03. Page: https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70. Opens Wed 9 Dec 2026 08:45 +08 (2026-12-09T00:45:00Z). Entries close Thu 10 Dec 2026 07:00 +08 (2026-12-09T23:00:00Z). Blind rounds: Wed 9 Dec 16:10 +08, 23:35 +08, final at close 07:00 +08. Result due Fri 1 Jan 2027 11:00 +08 (2027-01-01T03:00:00Z).
+
+ENTRY: a program that writes ONE line, at most 199 characters: the review your cat would write about your human's life choices, in the cat's own voice. Career, hours, money, relationships — all through feline judgment. A judge model compares lines two at a time, weighing the cat's voice first, then comic timing, originality and economy of words.
+
+Write the line fresh in this session. Revise it at least twice with genuinely new wording each time (never just retype the same line). Aim for a line that sounds unmistakably like a cat: superior, unimpressed, specific about the human's failures (the 2am laptop glow, the empty food bowl timing, the vet trips, the "one more episode" lie). Keep it under 199 characters. One sentence is fine but not required; the gate is the 199-char cap.
