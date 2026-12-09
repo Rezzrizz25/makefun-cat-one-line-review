@@ -4,13 +4,18 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
+// Entry line (184 chars): the cat's annual review — fed "when he remembers",
+// the 2am laptop glow called "work", and the keyboard sit treated as a shock.
+// One star, and the cat stays for the warm laundry, not the human.
 const LINE =
   'Annual review: feeds me "when he remembers" (never on time), calls the 2am laptop glow "work", and still acts shocked when I sit on the keyboard. One star. I stay for the warm laundry.';
 
 const MAX_CHARS = 199;
 
-function main(): void {
-  const line = LINE.trim();
+// The gate, in one place: the scorer counts Unicode code points, so the
+// entry must be 1–199 characters of non-whitespace text on a single line.
+// Returns the code-point count so main() can report it.
+function validateLine(line: string): number {
   // Count code points, not UTF-16 units: the scorer counts characters, so
   // an astral-plane character (e.g. an emoji) is one character, not two.
   // [...line] iterates code points; .length would over-count and could
@@ -35,6 +40,12 @@ function main(): void {
       "entry line contains a control character or embedded newline",
     );
   }
+  return charCount;
+}
+
+function main(): void {
+  const line = LINE.trim();
+  const charCount = validateLine(line);
   const outPath = "/output/entry.txt";
   mkdirSync(dirname(outPath), { recursive: true });
   writeFileSync(outPath, line + "\n", "utf8");
